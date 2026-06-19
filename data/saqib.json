@@ -1,0 +1,141 @@
+{
+  "personal_info": {
+    "name": "Muhammad Saqib",
+    "headline": "Flutter Developer | Generative AI Enthusiast | Software Engineer",
+    "email": "saqib@email.com",
+    "phone": "+92 3084075256",
+    "linkedin": "linkedin.com/in/saqib",
+    "github": "github.com/saqib",
+    "portfolio": "saqib.dev"
+  },
+  "summary": "Computer Science graduate with expertise in Flutter development and Generative AI. Skilled in building cross-platform mobile applications and AI-powered solutions with focus on performance and user experience.",
+  "skills": {
+    "Languages": [
+      "Dart",
+      "Python",
+      "Java",
+      "C++"
+    ],
+    "Mobile": [
+      "Flutter"
+    ],
+    "AI & ML": [
+      "Generative AI",
+      "Agentic AI",
+      "Prompt Engineering"
+    ],
+    "Database": [
+      "Firebase",
+      "SQL"
+    ],
+    "Tools": [
+      "Git",
+      "GitHub",
+      "VS Code",
+      "Android Studio"
+    ]
+  },
+  "experience": [
+    {
+      "job_title": "Associate Software Engineer",
+      "company": "Techinoid Solutions",
+      "location": "Lahore, Pakistan",
+      "start_date": "Sep 2025",
+      "end_date": "Present",
+      "achievements": [
+        "Developed cross-platform Flutter applications for iOS and Android platforms",
+        "Reduced app load time by 40% through optimization techniques",
+        "Integrated Generative AI features into production applications"
+      ]
+    },
+    {
+      "job_title": "Flutter Developer Intern",
+      "company": "Tech Startup XYZ",
+      "location": "Lahore, Pakistan",
+      "start_date": "Jun 2024",
+      "end_date": "Aug 2024",
+      "achievements": [
+        "Built and deployed 2 production-ready Flutter applications",
+        "Implemented Firebase integration for real-time data synchronization",
+        "Achieved 85% code coverage through unit and widget testing"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Donation Prediction System",
+      "tech_stack": [
+        "Flutter",
+        "Python",
+        "Firebase",
+        "Agentic AI"
+      ],
+      "start_date": "Nov 2024",
+      "end_date": "May 2025",
+      "description": [
+        "AI-powered platform using machine learning to forecast donor behavior and optimize campaigns",
+        "Implemented Flutter mobile app with role-based management system for admins and donors",
+        "Built Python backend with agentic AI for intelligent decision-making"
+      ],
+      "github_link": "github.com/saqib/donation-system",
+      "demo_link": "donation-demo.saqib.dev"
+    }
+  ],
+  "education": [
+    {
+      "degree": "Bachelor of Science in Computer Science",
+      "institution": "University of Engineering and Technology Lahore",
+      "start_date": "2021",
+      "end_date": "2025",
+      "cgpa": "3.50 / 4.00"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Code in Place",
+      "issuer": "Stanford University",
+      "year": "2025"
+    },
+    {
+      "name": "Google Certified Associate Android Developer",
+      "issuer": "Google",
+      "year": "2024"
+    }
+  ],
+  "leadership": [
+    {
+      "role": "Section Leader",
+      "organization": "Stanford Code in Place",
+      "start_date": "Apr 2025",
+      "end_date": "Jun 2025",
+      "contributions": [
+        "Mentored 25+ students from diverse backgrounds globally",
+        "Conducted weekly programming sessions covering advanced Python concepts",
+        "Provided personalized code review and feedback on student projects"
+      ]
+    },
+    {
+      "role": "President",
+      "organization": "UET Computer Science Society",
+      "start_date": "Jan 2024",
+      "end_date": "Dec 2024",
+      "contributions": [
+        "Organized 20+ technical workshops and seminars for 500+ students",
+        "Led cross-functional team of 15 members to organize annual tech conference",
+        "Established mentorship program connecting senior and junior students"
+      ]
+    }
+  ],
+  "awards": [
+    {
+      "name": "Prime Minister Laptop Award",
+      "year": "2024",
+      "description": "Merit-based award recognizing top academic performance in Computer Science"
+    },
+    {
+      "name": "UET Dean's Merit Scholarship",
+      "year": "2023",
+      "description": "Full tuition scholarship for maintaining distinction in academics"
+    }
+  ]
+}

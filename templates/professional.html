@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CV - {{ personal_info.name }}</title>
+</head>
+
+<body>
+
+  <!-- HEADER SECTION -->
+  <div class="header">
+    <h1 class="name">{{ personal_info.name }}</h1>
+    <p class="headline">{{ personal_info.headline }}</p>
+    <div class="contact-info">
+      <span>{{ personal_info.email }}</span>
+      {% if personal_info.phone %}<span> | {{ personal_info.phone }}</span>{% endif %}
+      {% if personal_info.linkedin %}<span> | <a href="https://{{ personal_info.linkedin }}">LinkedIn</a></span>{% endif
+      %}
+      {% if personal_info.github %}<span> | <a href="https://{{ personal_info.github }}">GitHub</a></span>{% endif %}
+      {% if personal_info.portfolio %}<span> | <a href="https://{{ personal_info.portfolio }}">Portfolio</a></span>{%
+      endif %}
+    </div>
+  </div>
+
+  <!-- SUMMARY SECTION -->
+  {% if summary %}
+  <section class="section">
+    <h2 class="section-heading">SUMMARY</h2>
+    <p class="summary-text">{{ summary }}</p>
+  </section>
+  {% endif %}
+
+  <!-- SKILLS SECTION -->
+  {% if skills %}
+  <section class="section">
+    <h2 class="section-heading">SKILLS</h2>
+    <div class="skills-container">
+      {% for category, items in skills.items() %}
+      <div class="skill-category"><span class="skill-category-name">{{ category }}:</span> <span class="skill-items">{{
+          items|join(', ') }}</span></div>
+      {% endfor %}
+    </div>
+  </section>
+  {% endif %}
+
+  <!-- PROFESSIONAL EXPERIENCE SECTION -->
+  {% if experience %}
+  <section class="section">
+    <h2 class="section-heading">PROFESSIONAL EXPERIENCE</h2>
+    {% for exp in experience %}
+    <div class="entry">
+      <div class="entry-header">
+        <h3 class="entry-title">{{ exp.job_title }}</h3>
+        <span class="entry-dates">{{ exp.start_date }} – {{ exp.end_date }}</span>
+      </div>
+      <p class="entry-subtitle">{{ exp.company }} | {{ exp.location }}</p>
+      <ul class="entry-list">
+        {% for achievement in exp.achievements %}
+        <li>{{ achievement }}</li>
+        {% endfor %}
+      </ul>
+    </div>
+    {% endfor %}
+  </section>
+  {% endif %}
+
+  <!-- PROJECTS SECTION -->
+  {% if projects %}
+  <section class="section">
+    <h2 class="section-heading">PROJECTS</h2>
+    {% for proj in projects %}
+    <div class="entry">
+      <div class="entry-header">
+        <h3 class="entry-title">{{ proj.name }}</h3>
+        <span class="entry-dates">{{ proj.start_date }} – {{ proj.end_date }}</span>
+      </div>
+      <p class="entry-tech">{{ proj.tech_stack|join(' • ') }}</p>
+      <ul class="entry-list">
+        {% for desc in proj.description %}
+        <li>{{ desc }}</li>
+        {% endfor %}
+      </ul>
+      {% if proj.github_link or proj.demo_link %}
+      <p class="entry-links">
+        {% if proj.github_link %}<a href="https://{{ proj.github_link }}">GitHub</a>{% endif %}
+        {% if proj.github_link and proj.demo_link %} | {% endif %}
+        {% if proj.demo_link %}<a href="https://{{ proj.demo_link }}">Demo</a>{% endif %}
+      </p>
+      {% endif %}
+    </div>
+    {% endfor %}
+  </section>
+  {% endif %}
+
+  <!-- EDUCATION SECTION -->
+  {% if education %}
+  <section class="section">
+    <h2 class="section-heading">EDUCATION</h2>
+    {% for edu in education %}
+    <div class="entry">
+      <div class="entry-header">
+        <h3 class="entry-title">{{ edu.degree }}</h3>
+        <span class="entry-dates">{{ edu.start_date }} – {{ edu.end_date }}</span>
+      </div>
+      <p class="entry-subtitle">{{ edu.institution }}</p>
+      {% if edu.cgpa %}<p class="entry-detail">CGPA: {{ edu.cgpa }}</p>{% endif %}
+    </div>
+    {% endfor %}
+  </section>
+  {% endif %}
+
+  <!-- CERTIFICATIONS SECTION -->
+  {% if certifications %}
+  <section class="section">
+    <h2 class="section-heading">CERTIFICATIONS</h2>
+    {% for cert in certifications %}
+    <div class="cert-entry">
+      <p class="cert-title">{{ cert.name }}</p>
+      <p class="cert-issuer">{{ cert.issuer }} | {{ cert.year }}</p>
+    </div>
+    {% endfor %}
+  </section>
+  {% endif %}
+
+  <!-- LEADERSHIP & VOLUNTEERING SECTION -->
+  {% if leadership %}
+  <section class="section">
+    <h2 class="section-heading">LEADERSHIP & VOLUNTEERING</h2>
+    {% for lead in leadership %}
+    <div class="entry">
+      <div class="entry-header">
+        <h3 class="entry-title">{{ lead.role }}</h3>
+        <span class="entry-dates">{{ lead.start_date }} – {{ lead.end_date }}</span>
+      </div>
+      <p class="entry-subtitle">{{ lead.organization }}</p>
+      <ul class="entry-list">
+        {% for contribution in lead.contributions %}
+        <li>{{ contribution }}</li>
+        {% endfor %}
+      </ul>
+    </div>
+    {% endfor %}
+  </section>
+  {% endif %}
+
+  <!-- AWARDS & ACHIEVEMENTS SECTION -->
+  {% if awards %}
+  <section class="section">
+    <h2 class="section-heading">AWARDS & ACHIEVEMENTS</h2>
+    {% for award in awards %}
+    <div class="award-entry">
+      <p class="award-title">{{ award.name }} <span class="award-year">({{ award.year }})</span></p>
+      <p class="award-description">{{ award.description }}</p>
+    </div>
+    {% endfor %}
+  </section>
+  {% endif %}
+
+</body>
+
+</html>
+
+<!-- AWARDS & ACHIEVEMENTS SECTION -->
+{% if awards %}
+<section class="section">
+  <h2 class="section-heading">Awards & Achievements</h2>
+  {% for award in awards %}
+  <div class="award-entry">
+    <h3 class="award-name">{{ award.name }}</h3>
+    <p class="award-meta">{{ award.year }}</p>
+    <p class="award-description">{{ award.description }}</p>
+  </div>
+  {% endfor %}
+</section>
+{% endif %}
+
+</body>
+
+</html>
